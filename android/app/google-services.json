@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "617657291901",
+    "firebase_url": "https://mega-event-dba7a-default-rtdb.firebaseio.com",
+    "project_id": "mega-event-dba7a",
+    "storage_bucket": "mega-event-dba7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617657291901:android:5a7a4c7e8a174ce13fcd14",
+        "android_client_info": {
+          "package_name": "com.example.mega_event"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWe_zQKG9yqeoQFRafKr761Or3mD84lzA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
